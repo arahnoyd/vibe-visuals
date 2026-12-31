@@ -1,0 +1,2 @@
+{"required":true,"package":"vibe.mixin","compatibilityLevel":"JAVA_17","refmap":"vibevisuals.refmap.json",
+"client":["SkyMixin"],"injectors":{"defaultRequire":1}}
